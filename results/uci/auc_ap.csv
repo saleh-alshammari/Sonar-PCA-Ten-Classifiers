@@ -1,0 +1,13 @@
+,ROC_AUC,ROC_AUC,AP,AP
+Rep,none,pca8,none,pca8
+Model,,,,
+AdaBoost,88.4,83.42,90.77,85.63
+Extra Trees,93.33,90.06,94.48,92.12
+Gradient Boosting,91.89,88.69,93.26,91.2
+KNN,91.39,90.99,90.35,90.55
+Logistic Regression,85.83,82.38,87.52,83.92
+MLP,93.38,92.16,93.95,93.61
+Naive Bayes,80.25,82.1,80.1,84.36
+Random Forest,92.24,89.69,93.71,92.09
+SVM,95.2,92.02,96.04,93.59
+XGBoost,93.44,88.36,94.53,90.66
